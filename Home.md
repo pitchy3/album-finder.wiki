@@ -1,5 +1,7 @@
 # Album Finder is a self-hosted, vibe-coded frontend for adding music to Lidarr.
 
+[![Test Suite](https://github.com/pitchy3/album-finder/actions/workflows/test.yml/badge.svg)](https://github.com/pitchy3/album-finder/actions/workflows/test.yml) [![Build and Publish Docker Image](https://github.com/pitchy3/album-finder/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/pitchy3/album-finder/actions/workflows/docker-publish.yml)
+
 ## Key Features
 ### 🎵 Music Discovery
 - **Dual Search Modes**
