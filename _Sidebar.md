@@ -1,4 +1,4 @@
-[Album Finder](album-finder)
+[Album Finder](home)
 
 [Prerequisites](prerequisites)
 
