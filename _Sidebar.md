@@ -4,3 +4,4 @@
 
 [Installation](installation)
 
+[Configuration](configuration)
