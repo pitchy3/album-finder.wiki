@@ -24,6 +24,9 @@ In Authentik, set up OIDC as follows:
     - Client type: Confidential
     - Redirect URIs/Origins: https://album-finder.example.com/auth/callback
     - Advanced protocol settings, Scopes: Include email, openid, profile, and offline_access
+3. Copy the following fields into your OIDC settings:
+<img width="1529" height="584" alt="image" src="https://github.com/user-attachments/assets/feb6ef20-aaea-4b60-997d-fcc278544446" />
+
 
 ### APIKey Auth
 
